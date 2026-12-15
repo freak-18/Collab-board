@@ -1,0 +1,9 @@
+/* Make React Flow handles always visible */
+.react-flow__handle {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.react-flow__node:hover .react-flow__handle {
+  opacity: 1 !important;
+}
